@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Teachers' Day Message Card</title>
+    <script src="/_sdk/element_sdk.js"></script>
+    <script src="/_sdk/data_sdk.js" type="text/javascript"></script>
+    <script src="https://cdn.tailwindcss.com" type="text/javascript"></script>
+    <link rel="stylesheet" href="style.css">
+  </head>
+
+  <body>
+<main>
+   <div class="card-container">
+    <div class="instruction">
+     Click to open the envelope!
+    </div>
+    <div class="letter-instruction" style="position: absolute; top: -40px; left: 50%; transform: translateX(-50%); background: rgba(0,0,0,0.8); color: white; padding: 8px 16px; border-radius: 20px; font-size: 12px; opacity: 0; animation: fadeInOut 3s ease-in-out infinite 4s;">
+     Click the letter to unfold it!
+    </div><!-- Floating Hearts Background -->
+    <div class="floating-hearts">
+     <div class="floating-heart">
+      💕
+     </div>
+     <div class="floating-heart">
+      💖
+     </div>
+     <div class="floating-heart">
+      💝
+     </div>
+     <div class="floating-heart">
+      💗
+     </div>
+    </div><!-- Twinkling Stars -->
+    <div class="twinkling-stars">
+     <div class="twinkling-star star-1">
+      ✨
+     </div>
+     <div class="twinkling-star star-2">
+      ⭐
+     </div>
+     <div class="twinkling-star star-3">
+      ✨
+     </div>
+     <div class="twinkling-star star-4">
+      ⭐
+     </div>
+    </div>
+    <div class="envelope" id="envelope">
+     <div class="envelope-flap"></div>
+     <div class="envelope-body"></div>
+     <div class="envelope-photo" id="envelopePhoto"><img id="envelopeImage" class="user-image" style="display: none;" alt="Your photo" onerror="this.style.display='none'; document.getElementById('envelopePlaceholder').style.display='block';">
+      <div id="envelopePlaceholder" class="placeholder-icon">
+       📸
+      </div><input type="file" id="envelopeImageUpload" accept="image/*" style="display: none;">
+      <div class="upload-overlay"><span>Add Photo</span>
+      </div>
+     </div>
+     <div class="spiral-heart">
+      <div class="turtle-spiral">
+       <div class="spiral-path"></div>
+       <div class="spiral-path"></div>
+       <div class="spiral-path"></div>
+       <div class="spiral-path"></div>
+       <div class="spiral-path"></div>
+       <div class="spiral-path"></div>
+       <div class="spiral-path"></div>
+       <div class="spiral-path"></div>
+       <div class="spiral-path"></div>
+       <div class="spiral-path"></div>
+       <div class="spiral-path"></div>
+       <div class="spiral-path"></div>
+       <div class="spiral-path"></div>
+       <div class="spiral-path"></div>
+       <div class="spiral-path"></div>
+       <div class="spiral-path"></div>
+       <div class="spiral-path"></div>
+       <div class="spiral-path"></div>
+       <div class="spiral-path"></div>
+       <div class="spiral-path"></div>
+      </div>
+      <div class="heart-center">
+       💖
+      </div>
+     </div>
+     <div class="letter" id="letter">
+      <div class="letter-content-wrapper"><!-- Open button that appears when letter is folded --> <button class="open-button" id="openButton">Open</button>
+       <div class="tri-fold-container"><!-- Left fold section -->
+        <div class="fold-section fold-left">
+         <div class="fold-content">
+          <div class="flowers flower-1">
+           🌸
+          </div>
+          <div class="hearts heart-1">
+           💕
+          </div>
+          <div class="letter-header">
+           <h2 class="letter-title" id="letterTitle">Happy Teachers' Day!</h2>
+           <p class="teacher-name">Dear <span id="teacherName">Amazing Teacher</span>,</p>
+          </div>
+         </div>
+        </div><!-- Center fold section -->
+        <div class="fold-section fold-center">
+         <div class="fold-content">
+          <div class="flowers flower-2">
+           🌺
+          </div>
+          <div class="flowers flower-3">
+           🌼
+          </div>
+          <div class="hearts heart-2">
+           💖
+          </div>
+          <div class="hearts heart-3">
+           💝
+          </div>
+          <div class="message-text" id="messageText">
+            Happy Teachers' Day, Ma! <br><br>
+            Thank you for being my first and most inspiring teacher. You may not teach in a classroom, but you have taught me the most important lessons in life—how to be kind, strong, and true to myself. You were the first person who guided me, believed in me, and showed me how to stand tall in this world. <br><br>
+            I owe so much of who I am today to your love, patience, and wisdom. You didn't just raise a daughter—you shaped a heart, a mind, and a dreamer. <br><br>
+            Thank you, Ma, for always teaching with love. You will forever be my greatest teacher. I love you!!
+          </div>
+         </div>
+        </div><!-- Right fold section -->
+        <div class="fold-section fold-right">
+         <div class="fold-content">
+          <div class="flowers flower-4">
+           🌷
+          </div>
+          <div class="hearts heart-4">
+           💗
+          </div>
+          <div class="signature">
+           With love and gratitude,<br><span id="studentName">Your Student</span> ❤️
+          </div>
+         </div>
+        </div>
+       </div>
+      </div>
+     </div>
+    </div>
+   </div>
+  </main>
+    <script src="script.js"></script>
+</body>
+</html>
